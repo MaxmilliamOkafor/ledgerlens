@@ -1,0 +1,47 @@
+{
+  "metrics": {
+    "auc": 0.813,
+    "ks": 0.4678,
+    "brier": 0.1022,
+    "default_rate": 0.1625,
+    "n_train": 9000,
+    "n_test": 3000
+  },
+  "fairness": {
+    "before": {
+      "by_group": {
+        "1": {
+          "selection_rate": 0.0557,
+          "tpr": 0.2642,
+          "fpr": 0.0151
+        },
+        "2": {
+          "selection_rate": 0.0643,
+          "tpr": 0.2905,
+          "fpr": 0.0208
+        }
+      },
+      "demographic_parity_diff": 0.0086,
+      "equalized_odds_diff": 0.0262,
+      "accuracy": 0.8677
+    },
+    "after": {
+      "by_group": {
+        "1": {
+          "selection_rate": 0.0577,
+          "tpr": 0.2683,
+          "fpr": 0.0167
+        },
+        "2": {
+          "selection_rate": 0.0576,
+          "tpr": 0.2739,
+          "fpr": 0.016
+        }
+      },
+      "demographic_parity_diff": 0.0001,
+      "equalized_odds_diff": 0.0056,
+      "accuracy": 0.868
+    },
+    "eo_diff_reduction_pct": 78.6
+  }
+}
