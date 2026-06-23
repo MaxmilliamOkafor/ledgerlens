@@ -51,9 +51,7 @@ def _new_xgb(seed: int) -> XGBClassifier:
 def train(seed: int = 42, n: int = 12000) -> TrainedModel:
     df = generate(n=n, seed=seed)
     X, y = df[FEATURES], df["default"]
-    X_tr, X_te, y_tr, y_te = train_test_split(
-        X, y, test_size=0.25, random_state=seed, stratify=y
-    )
+    X_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.25, random_state=seed, stratify=y)
 
     # Raw model (kept for fast SHAP TreeExplainer) trained on all training data.
     raw = _new_xgb(seed)

@@ -21,8 +21,11 @@
 </p>
 
 <p align="center">
-  <!-- 10–15s GIF: drag the what-if sliders, watch PD + SHAP bars update. Save to docs/demo.gif -->
-  <img src="docs/demo.gif" alt="LedgerLens what-if simulator" width="760">
+  <a href="https://maxmilliamokafor.github.io/ledgerlens/">
+    <img src="docs/preview.svg" alt="LedgerLens what-if simulator preview — click to open" width="760">
+  </a>
+  <br>
+  <em><a href="https://maxmilliamokafor.github.io/ledgerlens/">▶ Open the live demo</a> — drag the sliders and watch the score &amp; reasons update.</em>
 </p>
 
 ---

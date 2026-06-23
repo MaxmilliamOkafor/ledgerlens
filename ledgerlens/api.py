@@ -55,9 +55,7 @@ def score(applicant: Applicant) -> ScoreResponse:
     _ensure_model()
     row = pd.DataFrame([applicant.model_dump()])[FEATURES]
     prob = float(_STATE["model"].calibrated.predict_proba(row)[:, 1][0])
-    drivers = [
-        DriverOut(**d.__dict__) for d in _STATE["explainer"].explain(row, top_k=5)
-    ]
+    drivers = [DriverOut(**d.__dict__) for d in _STATE["explainer"].explain(row, top_k=5)]
     return ScoreResponse(
         probability_of_default=round(prob, 4),
         decision=_decision(prob),
