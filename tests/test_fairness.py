@@ -15,9 +15,6 @@ def test_audit_reports_groups_and_diffs():
 
 def test_mitigation_does_not_worsen_equalized_odds():
     rep = audit_and_mitigate(_M.calibrated, _M.X_test, _M.y_test, _M.sex_test)
-    assert (
-        rep["after"]["equalized_odds_diff"]
-        <= rep["before"]["equalized_odds_diff"] + 1e-6
-    )
+    assert rep["after"]["equalized_odds_diff"] <= rep["before"]["equalized_odds_diff"] + 1e-6
     # accuracy should remain reasonable after mitigation
     assert rep["after"]["accuracy"] > 0.7

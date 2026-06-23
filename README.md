@@ -21,8 +21,11 @@
 </p>
 
 <p align="center">
-  <!-- 10–15s GIF: drag the what-if sliders, watch PD + SHAP bars update. Save to docs/demo.gif -->
-  <img src="docs/demo.gif" alt="LedgerLens what-if simulator" width="760">
+  <a href="https://maxmilliamokafor.github.io/ledgerlens/">
+    <img src="docs/preview.svg" alt="LedgerLens what-if simulator preview — click to open" width="760">
+  </a>
+  <br>
+  <em><a href="https://maxmilliamokafor.github.io/ledgerlens/">▶ Open the live demo</a> — drag the sliders and watch the score &amp; reasons update.</em>
 </p>
 
 ---
@@ -137,11 +140,12 @@ ruff + black + pytest on every push.
 
 A self-contained demo lives in [`docs/index.html`](docs/index.html) and is served
 free via GitHub Pages at **https://maxmilliamokafor.github.io/ledgerlens/** — the link
-to put on a CV. It runs in the browser with no backend.
+to put on a CV. It runs entirely in the browser with no backend.
 
-**Enable it once:** either the included workflow `.github/workflows/pages.yml`
-deploys it automatically on push (repo *Settings → Pages → Source: GitHub Actions*),
-or set *Settings → Pages → Source: Deploy from a branch → `main` / `/docs`*.
+**Turn it on once (≈20 s):** open the repo's *Settings → Pages → Build and
+deployment*, set **Source: Deploy from a branch**, choose branch **`main`** and
+folder **`/docs`**, then click **Save**. GitHub publishes the page within a minute —
+no workflow, no build step.
 
 ## 📜 License
 

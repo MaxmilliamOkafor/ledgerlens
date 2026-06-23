@@ -49,17 +49,11 @@ def _audit(y_true, y_pred, sensitive) -> FairnessReport:
             for k, row in mf.by_group.to_dict("index").items()
         },
         demographic_parity_diff=round(
-            float(
-                demographic_parity_difference(
-                    y_true, y_pred, sensitive_features=sensitive
-                )
-            ),
+            float(demographic_parity_difference(y_true, y_pred, sensitive_features=sensitive)),
             4,
         ),
         equalized_odds_diff=round(
-            float(
-                equalized_odds_difference(y_true, y_pred, sensitive_features=sensitive)
-            ),
+            float(equalized_odds_difference(y_true, y_pred, sensitive_features=sensitive)),
             4,
         ),
         accuracy=round(float(accuracy_score(y_true, y_pred)), 4),

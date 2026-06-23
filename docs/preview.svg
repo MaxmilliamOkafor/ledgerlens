@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <rect width="800" height="420" rx="14" fill="#0d1117"/>
+  <text x="32" y="50" fill="#e6edf3" font-size="28" font-weight="700">LedgerLens</text>
+  <text x="32" y="76" fill="#8b949e" font-size="15">Explainable, fairness-audited credit-risk scoring — reasons update live</text>
+  <rect x="630" y="32" width="138" height="26" rx="13" fill="#23863622"/>
+  <circle cx="648" cy="45" r="5" fill="#3fb950"/>
+  <text x="660" y="50" fill="#3fb950" font-size="13" font-weight="600">LIVE · in-browser</text>
+
+  <!-- applicant sliders card -->
+  <rect x="32" y="100" width="300" height="286" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="48" y="126" fill="#e6edf3" font-size="14" font-weight="600">Applicant</text>
+  <g fill="#8b949e" font-size="12">
+    <text x="48" y="154">Months delinquent (PAY_0)</text>
+    <text x="48" y="196">Credit utilisation</text>
+    <text x="48" y="238">Credit limit</text>
+    <text x="48" y="280">Age</text>
+    <text x="48" y="322">Protected group</text>
+  </g>
+  <g>
+    <rect x="48" y="162" width="236" height="6" rx="3" fill="#21262d"/><circle cx="190" cy="165" r="8" fill="#58a6ff"/>
+    <rect x="48" y="204" width="236" height="6" rx="3" fill="#21262d"/><circle cx="150" cy="207" r="8" fill="#58a6ff"/>
+    <rect x="48" y="246" width="236" height="6" rx="3" fill="#21262d"/><circle cx="110" cy="249" r="8" fill="#58a6ff"/>
+    <rect x="48" y="288" width="236" height="6" rx="3" fill="#21262d"/><circle cx="120" cy="291" r="8" fill="#58a6ff"/>
+  </g>
+
+  <!-- decision card -->
+  <rect x="348" y="100" width="420" height="286" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="558" y="170" fill="#f85149" font-size="46" font-weight="800" text-anchor="middle">52.4%</text>
+  <text x="558" y="200" fill="#f85149" font-size="22" font-weight="700" text-anchor="middle">DECLINE</text>
+  <rect x="372" y="216" width="372" height="10" rx="5" fill="#21262d"/>
+  <rect x="372" y="216" width="195" height="10" rx="5" fill="#f85149"/>
+  <text x="372" y="254" fill="#e6edf3" font-size="14" font-weight="600">Why — top risk drivers (SHAP)</text>
+  <g font-size="13">
+    <text x="372" y="282" fill="#8b949e">UTILISATION</text><rect x="486" y="272" width="150" height="12" rx="3" fill="#f85149"/><text x="644" y="282" fill="#e6edf3">+1.04</text>
+    <text x="372" y="306" fill="#8b949e">PAY_0</text><rect x="486" y="296" width="110" height="12" rx="3" fill="#f85149"/><text x="604" y="306" fill="#e6edf3">+0.95</text>
+    <text x="372" y="330" fill="#8b949e">LIMIT_BAL</text><rect x="486" y="320" width="40" height="12" rx="3" fill="#3fb950"/><text x="534" y="330" fill="#e6edf3">-0.48</text>
+    <text x="372" y="354" fill="#8b949e">AGE</text><rect x="486" y="344" width="22" height="12" rx="3" fill="#3fb950"/><text x="516" y="354" fill="#e6edf3">-0.10</text>
+  </g>
+
+  <text x="400" y="410" fill="#58a6ff" font-size="14" font-weight="600" text-anchor="middle">Click to open the live demo — drag the sliders, watch the score &amp; reasons update · AUC 0.813</text>
+</svg>
